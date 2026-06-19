@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dqcuq43sq0a0d"]
+
+[ext_resource type="Texture2D" uid="uid://cwjkgfvvtwq0d" path="res://textures/background.png" id="1_4lhdk"]
+[ext_resource type="PackedScene" uid="uid://clbkd7kvdde22" path="res://player.tscn" id="2_jaclh"]
+
+[node name="Gym" type="Node2D" unique_id=313764500]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1109529682]
+scroll_offset = Vector2(-336, -689)
+repeat_size = Vector2(992, 992)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1695373679]
+texture_repeat = 3
+texture = ExtResource("1_4lhdk")
+centered = false
+
+[node name="Player" parent="." unique_id=1014601460 instance=ExtResource("2_jaclh")]
+position = Vector2(155, 102)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1141477168]
+zoom = Vector2(5, 5)
+process_callback = 0
+limit_enabled = false
+position_smoothing_enabled = true
+position_smoothing_speed = 3.0

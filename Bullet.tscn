@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://by4f4tsfkmbw4"]
+
+[ext_resource type="Script" uid="uid://bu4rq0a3tc6t3" path="res://bullet.gd" id="1_7281b"]
+[ext_resource type="Texture2D" uid="uid://xss3okpdinx0" path="res://textures/characters/character_ball_bullet.png" id="1_ayd6b"]
+[ext_resource type="Script" uid="uid://bgpw0yn1itaq4" path="res://components/movement_2d_component.gd" id="3_u8st5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ayd6b"]
+radius = 2.0
+
+[node name="Bullet" type="Area2D" unique_id=86820097]
+script = ExtResource("1_7281b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1751844141]
+shape = SubResource("CircleShape2D_ayd6b")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=281976563]
+texture = ExtResource("1_ayd6b")
+
+[node name="Movement2DComponent" type="Node" parent="." unique_id=1304184115]
+script = ExtResource("3_u8st5")
+speed = 150.0
+metadata/_custom_type_script = "uid://bgpw0yn1itaq4"
